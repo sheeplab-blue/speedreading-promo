@@ -1,9 +1,9 @@
 # プロモ動画コンプリートライブラリ（全28本・日英対応）総合ガイド＆SNS投稿テンプレート
 
-**処理速度・視覚トレ - 毎日10分の速読基礎ドリル / Focus & Memory: Daily Drills** の全28本のプロモ動画（**全8種目の縦型ショート16本 ＋ 切り口・世界観プロモ8本 ＋ App Store 公式 App Preview 4本**）の総合マニュアルです。
+**シュントレ - 速読基礎・脳トレ・ビジョントレ / OpticDrill: Schulte Table** の全28本のプロモ動画（**全8種目の縦型ショート16本 ＋ 切り口・世界観プロモ8本 ＋ App Store 公式 App Preview 4本**）の総合マニュアルです。
 
-- **公開タイミング**: **v1.0.1（iPhone & iPad 両対応・新ストア名反映版）公開後に投稿** してください。
-- **SNSショート共通仕様（24本）**: `1080×1920 / 60fps`・0秒即盤面フック・強化ペンタトニックSE（BGMなし、投稿時にトレンドBGM追加可）・`✓ 終了 / ✓ Finish` アイコン・鉄壁SNSセーフゾーン（下端42%＆右端135px空き）・公式ストア名検索バー（`App Storeで「処理速度・視覚トレ」` / `Focus & Memory: Daily Drills`）。
+- **公開タイミング**: **v1.0.3（新ブランド名 `シュントレ` / `OpticDrill: Schulte Table` 反映版）公開後に投稿** してください。
+- **SNSショート共通仕様（24本）**: `1080×1920 / 60fps`・0秒即盤面フック・強化ペンタトニックSE（BGMなし、投稿時にトレンドBGM追加可）・`✓ 終了 / ✓ Finish` アイコン・鉄壁SNSセーフゾーン（下端42%＆右端135px空き）・公式ストア名検索バー（`App Storeで「シュントレ」` / `OpticDrill: Schulte Table`）。
 - **App Store 公式 App Preview 仕様（4本）**: Apple 公式規定完全準拠（`30fps`・15〜30秒・実機UI全画面・外部ベゼルなし・価格/無料訴求なし・H.264 High Profile・AAC 48kHz 192kbps）。
   - iPhone 6.9インチ用: **`886×1920`** (`app-preview-iphone-{ja,en}.mp4`, 24.50秒)
   - iPad 13インチ用: **`1200×1600`** (`app-preview-ipad-{ja,en}.mp4`, 23.57秒)
@@ -59,7 +59,7 @@
 > 資料読みや資格勉強のインプット速度の土台になる「見る・見分ける力」を、1日10分のドリルで鍛えられます。
 >
 > ・無料プランで「一行サーチ」や毎日6種目のメニューが遊べます（広告なし）
-> App Store で「処理速度・視覚トレ」で検索して、あなたは何行いけるか挑戦してみてください👇
+> App Store で「シュントレ」で検索して、あなたは何行いけるか挑戦してみてください👇
 >
 > #脳トレ #速読 #視覚トレーニング #資格勉強 #集中力 #勉強法 #個人開発 #iPhoneアプリ
 
@@ -69,7 +69,7 @@
 > Line Search trains fast left-to-right visual scanning while ignoring lookalike distractors — great for sharper reading focus and study efficiency.
 >
 > Ad-free iPhone & iPad app with a free daily 6-drill routine & Line Search practice included.
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) — how many lines can you clear? 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) — how many lines can you clear? 👇
 >
 > #visualspeed #braintraining #focus #productivity #studytips #readingfocus #iosapp #indiedev
 
@@ -84,7 +84,7 @@
 > 動画では60秒で66問・正答率100%！あなたは何点とれる？
 >
 > ・全8種目の視覚・記憶・論理ドリル（広告なし・反応時間記録付き）
-> App Store で「処理速度・視覚トレ」で検索して挑戦してみてください👇
+> App Store で「シュントレ」で検索して挑戦してみてください👇
 >
 > #脳トレ #間違い探し #集中力 #視覚トレーニング #処理速度 #個人開発 #iPhoneアプリ
 
@@ -94,7 +94,7 @@
 > "Same or Different" pushes your instant visual verification and error-detection speed under a 60-second timer.
 >
 > Built as an ad-free iPhone & iPad visual-speed trainer with 8 structured drills and reaction-time tracking.
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) — how high can you score? 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) — how high can you score? 👇
 >
 > #braintraining #focus #spotthedifference #visualspeed #productivity #iosapp #indiedev
 
@@ -108,7 +108,7 @@
 > 1文字ずつ追うのではなく、視野を広げて盤面全体を一気にスキャンする「文字探し」（全5ラウンド）。
 > 1日10分の視覚・処理速度トレーニングで、目の動きを数字で鍛えられます。
 >
-> App Store で「処理速度・視覚トレ」で検索して、あなたなら何秒でクリアできるか試してみてください👇
+> App Store で「シュントレ」で検索して、あなたなら何秒でクリアできるか試してみてください👇
 >
 > #脳トレ #周辺視野 #集中力 #速読 #資格勉強 #個人開発 #iPhoneアプリ
 
@@ -117,7 +117,7 @@
 >
 > Target Hunt trains peripheral scanning across 5 fast rounds — built to sharpen visual speed without gimmicks or ads.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) — how fast can you clear all 5 rounds? 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) — how fast can you clear all 5 rounds? 👇
 >
 > #peripheralvision #braintraining #focus #visualspeed #studytips #iosapp #indiedev
 
@@ -132,7 +132,7 @@
 > 画面をじっと見て、頭の中にそのまま焼き付けてみてください！
 >
 > ・全8種目の視覚・処理速度・記憶ドリル（広告なし・iPhone/iPad対応）
-> App Store で「処理速度・視覚トレ」で検索して、何桁までいけたかコメントで教えてください👇
+> App Store で「シュントレ」で検索して、何桁までいけたかコメントで教えてください👇
 >
 > #瞬間記憶 #脳トレ #記憶力 #集中力 #資格勉強 #個人開発 #iPhoneアプリ
 
@@ -141,7 +141,7 @@
 >
 > Every right answer adds one more digit in Flash Memory — part of an ad-free 8-drill visual speed & memory trainer for iPhone and iPad.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) and drop your max digits in the comments 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) and drop your max digits in the comments 👇
 >
 > #memorytraining #flashmemory #braintraining #focus #productivity #iosapp #indiedev
 
@@ -156,7 +156,7 @@
 > 制限時間つきで30問をテンポよく解くことで、文章読解と瞬時の論理判断を鍛えます。
 >
 > ・広告なし・全8種目の視覚＆認知スピードトレ（iPhone・iPad対応）
-> App Store で「処理速度・視覚トレ」で検索して挑戦してみてください👇
+> App Store で「シュントレ」で検索して挑戦してみてください👇
 >
 > #ロジッククイズ #論理クイズ #脳トレ #思考力 #資格勉強 #集中力 #個人開発 #iPhoneアプリ
 
@@ -165,7 +165,7 @@
 >
 > Logic Quiz challenges you to rank statements in your head under time pressure — part of an ad-free 8-drill visual speed & reasoning app for iPhone and iPad.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) to try all 30 questions 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) to try all 30 questions 👇
 >
 > #logicpuzzle #braintraining #mentalmath #focus #criticalthinking #iosapp #indiedev
 
@@ -179,7 +179,7 @@
 > 「0」からスタートして、矢印の指示どおりに頭の中でマスをたどる「イメージ移動」。
 > ワーキングメモリと空間把握力を1日10分のドリルで鍛えられます。
 >
-> App Store で「処理速度・視覚トレ」で検索して、全問ノーミスに挑戦してみてください👇
+> App Store で「シュントレ」で検索して、全問ノーミスに挑戦してみてください👇
 >
 > #脳トレ #ワーキングメモリ #空間認識 #集中力 #記憶力 #個人開発 #iPhoneアプリ
 
@@ -188,7 +188,7 @@
 >
 > Mental Path trains spatial visualization and working memory without gimmicks or ads.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) on iPhone & iPad 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) on iPhone & iPad 👇
 >
 > #workingmemory #braintraining #spatialreasoning #focus #mindgames #iosapp #indiedev
 
@@ -203,7 +203,7 @@
 > 暗記科目や資格勉強の記憶術トレーニングにもおすすめです。
 >
 > ・広告なし・毎日10分の視覚・記憶・論理トレ（iPhone・iPad対応）
-> App Store で「処理速度・視覚トレ」で検索して何組思い出せるか挑戦👇
+> App Store で「シュントレ」で検索して何組思い出せるか挑戦👇
 >
 > #記憶術 #脳トレ #暗記法 #資格勉強 #記憶力 #集中力 #個人開発 #iPhoneアプリ
 
@@ -212,7 +212,7 @@
 >
 > Pair Memory builds associative recall alongside 7 other visual-speed and logic drills — completely ad-free on iPhone & iPad.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) — how many pairs can you recall? 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) — how many pairs can you recall? 👇
 >
 > #memorytraining #studyhacks #braintraining #focus #productivity #iosapp #indiedev
 
@@ -230,7 +230,7 @@
 > ・4つの能力と反応時間グラフ＆週1ベンチマーク
 >
 > 広告ゼロ・無料で今日からスタートできます。
-> App Store で「処理速度・視覚トレ」で検索👇
+> App Store で「シュントレ」で検索👇
 >
 > #速読 #脳トレ #視覚トレーニング #資格勉強 #仕事効率化 #個人開発 #iPhoneアプリ #iPadアプリ
 
@@ -239,7 +239,7 @@
 >
 > 8 structured drills including Schulte Table, Line Search, Same or Different, Flash Memory, Pair Memory, Logic Quiz & Mental Path — plus reaction-time charts and a weekly benchmark.
 >
-> Free to start on iPhone & iPad. Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) 👇
+> Free to start on iPhone & iPad. Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) 👇
 >
 > #schultetable #braintraining #focus #productivity #studytips #iosapp #ipadapp #indiedev
 
@@ -253,7 +253,7 @@
 > このアプリは感覚ではなく、4つの能力スコア・反応時間（秒）の推移グラフ・週1回の同条件ベンチマークで自分の変化を数字で確認できます。
 > 先週の自分より0.1秒でも速くなると、毎日の10分が楽しく続きます。
 >
-> App Store で「処理速度・視覚トレ」で検索👇
+> App Store で「シュントレ」で検索👇
 >
 > #習慣化 #脳トレ #データ可視化 #集中力 #資格勉強 #個人開発 #iPhoneアプリ
 
@@ -262,7 +262,7 @@
 >
 > Track 4 core abilities, watch your median reaction time drop, and run a weekly same-condition benchmark to compare week over week with real numbers.
 >
-> Ad-free on iPhone & iPad — search **"Focus & Memory: Daily Drills"** on the App Store 👇
+> Ad-free on iPhone & iPad — search **"OpticDrill: Schulte Table"** on the App Store 👇
 >
 > #productivity #habitbuilding #braintraining #focus #selfimprovement #iosapp #indiedev
 
@@ -276,7 +276,7 @@
 > 最初はサクッと解ける3×3からスタートして、6×6の36マスはまさに別世界。
 > レベル自動調整つきなので、初心者でも無理なくステップアップできます！
 >
-> App Store で「処理速度・視覚トレ」で検索して、何マスまでいけるか挑戦してみてください👇
+> App Store で「シュントレ」で検索して、何マスまでいけるか挑戦してみてください👇
 >
 > #シュルテ表 #脳トレ #周辺視野 #集中力 #挑戦してみた #個人開発 #iPhoneアプリ
 
@@ -285,7 +285,7 @@
 >
 > Adaptive difficulty lets you start simple and climb all the way to Master level at your own pace — ad-free on iPhone & iPad.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) and drop your best 6×6 time 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) and drop your best 6×6 time 👇
 >
 > #schultetable #peripheralvision #braintraining #focuschallenge #iosapp #indiedev
 
@@ -299,7 +299,7 @@
 > スマホでは味わえない広い盤面の5×5順番タッチや、横幅いっぱいの一行サーチ、見やすい成長グラフまでiPad専用レイアウトで完全対応。
 > 勉強や仕事の前の10分ウォームアップにぴったりです。
 >
-> App Store で「処理速度・視覚トレ」で検索👇
+> App Store で「シュントレ」で検索👇
 >
 > #iPadアプリ #iPad勉強法 #脳トレ #速読 #資格勉強 #仕事術 #個人開発
 
@@ -308,7 +308,7 @@
 >
 > Wide-field 5×5 Schulte tables, full-width Line Search, and crisp progress charts — designed natively for both iPhone and iPad with zero ads.
 >
-> Search **"Focus & Memory: Daily Drills"** on the App Store (link in bio) 👇
+> Search **"OpticDrill: Schulte Table"** on the App Store (link in bio) 👇
 >
 > #ipadapps #ipadstudy #studywithme #braintraining #focus #productivity #indiedev
 
@@ -316,7 +316,7 @@
 
 ## App Store Connect への App Preview 登録手順
 
-1. App Store Connect → **処理速度・視覚トレ** → 対象バージョン（v1.0.1 以降）の「Appプレビューとスクリーンショット」を開く。
+1. App Store Connect → **シュントレ / OpticDrill: Schulte Table** → 対象バージョン（v1.0.3 以降）の「Appプレビューとスクリーンショット」を開く。
 2. **日本語（ja）**:
    - **iPhone 6.9インチディスプレイ**: `promo/app-preview-iphone-ja.mp4`（`886×1920`, 30fps, 24.50秒）をアップロード
    - **iPad 13インチディスプレイ**: `promo/app-preview-ipad-ja.mp4`（`1200×1600`, 30fps, 23.57秒）をアップロード
