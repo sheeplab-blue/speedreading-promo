@@ -1,50 +1,142 @@
-# シュントレ / OpticDrill: Schulte Table — プロモ動画コンプリート原本（全28本・日英）
+# シュントレ / OpticDrill: Schulte Table — プロモ動画メガライブラリ（全100本）
 
-アプリ本体のソースコードや機密情報を一切含まない、**プロモ動画・App Store App Preview・台本のみを公開する専用リポジトリ**です。
-SNS投稿・App Store Connect 登録・外部AIレビュー時に、再圧縮なし（SNS用 `1080×1920 / 60fps`、App Preview 用 `886×1920` / `1200×1600 / 30fps`）の原本 MP4 にそのままアクセスできます。
+iPhone / iPad 向け視覚処理速度・脳トレアプリ **「シュントレ - 速読基礎・脳トレ・ビジョントレ」 / 「OpticDrill: Schulte Table」**（v1.0.3・10言語対応）の公式プロモーション動画 **全100本**（原本MP4）の公開リポジトリです。
 
-- **公開タイミング**: **v1.0.3（新ブランド名 `シュントレ` / `OpticDrill: Schulte Table` 反映版）公開後**
-- **SNSショート共通仕様（24本）**: `1080×1920 / 60fps`・0秒即盤面フック・強化ペンタトニックSE（BGMなし、`-16.2 〜 -21.3 dB`）・`✓ 終了 / ✓ Finish` アイコン・鉄壁SNSセーフゾーン（下端42%＆右端135px空き）・公式ストア名検索バー
-- **App Store 公式 App Preview 仕様（4本）**: Apple 公式規定準拠（`30fps`・23.5〜24.5秒・実機UI全画面・外部ベゼルなし・価格/無料訴求なし・H.264 High Profile・AAC 48kHz 192kbps）
+- **総合カタログ＆コピペ用SNS投稿テンプレート**: [mega-catalog-100.md](./mega-catalog-100.md) / [promo-series-scripts.md](./promo-series-scripts.md)
+- **収録内容**: 既存コア28本（ルート直下）＋ 新規72本（参加型10・バリエーション8・悩み別フック16・海外8言語ショート24・海外8言語App Preview 8・横長16:9＆正方形1:1の6）＝ **計100本**
+- **全100本検証済み**: 解像度・FPS・尺・音声ラウドネス（-16〜-21 dB）すべて規格準拠・エラーゼロ。
 
----
+## コア28本（全8種目・4ショーケース・日英App Preview）
 
-## 1. 全8種目 縦型ショート動画（日英16本・1080×1920 / 60fps）
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `app-preview-ipad-en.mp4` | 1.97 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-ipad-en.mp4 |
+| `app-preview-ipad-ja.mp4` | 1.89 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-ipad-ja.mp4 |
+| `app-preview-iphone-en.mp4` | 4.04 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-iphone-en.mp4 |
+| `app-preview-iphone-ja.mp4` | 3.77 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-iphone-ja.mp4 |
+| `difficulty-ladder-en.mp4` | 9.23 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/difficulty-ladder-en.mp4 |
+| `difficulty-ladder-ja.mp4` | 9.26 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/difficulty-ladder-ja.mp4 |
+| `flash-memory-en.mp4` | 8.64 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/flash-memory-en.mp4 |
+| `flash-memory-ja.mp4` | 8.74 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/flash-memory-ja.mp4 |
+| `ipad-promo-en.mp4` | 8.32 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/ipad-promo-en.mp4 |
+| `ipad-promo-ja.mp4` | 8.34 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/ipad-promo-ja.mp4 |
+| `line-search-en.mp4` | 7.65 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/line-search-en.mp4 |
+| `line-search-ja.mp4` | 7.74 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/line-search-ja.mp4 |
+| `logic-quiz-en.mp4` | 7.29 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/logic-quiz-en.mp4 |
+| `logic-quiz-ja.mp4` | 7.40 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/logic-quiz-ja.mp4 |
+| `mental-path-en.mp4` | 7.87 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/mental-path-en.mp4 |
+| `mental-path-ja.mp4` | 7.77 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/mental-path-ja.mp4 |
+| `pair-memory-en.mp4` | 8.91 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/pair-memory-en.mp4 |
+| `pair-memory-ja.mp4` | 8.73 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/pair-memory-ja.mp4 |
+| `schulte-challenge-en.mp4` | 8.47 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/schulte-challenge-en.mp4 |
+| `schulte-challenge-ja.mp4` | 8.45 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/schulte-challenge-ja.mp4 |
+| `speed-check-en.mp4` | 8.25 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/speed-check-en.mp4 |
+| `speed-check-ja.mp4` | 8.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/speed-check-ja.mp4 |
+| `stats-benchmark-en.mp4` | 9.09 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/stats-benchmark-en.mp4 |
+| `stats-benchmark-ja.mp4` | 8.94 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/stats-benchmark-ja.mp4 |
+| `target-hunt-en.mp4` | 8.37 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/target-hunt-en.mp4 |
+| `target-hunt-ja.mp4` | 8.39 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/target-hunt-ja.mp4 |
+| `teaser-digest-en.mp4` | 10.90 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/teaser-digest-en.mp4 |
+| `teaser-digest-ja.mp4` | 10.75 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/teaser-digest-ja.mp4 |
 
-| # | 種目（JP / EN） | 日本語版（原本直リンク） | 英語版（原本直リンク） |
-| --- | --- | --- | --- |
-| 1 | 順番タッチ / Schulte Table | [schulte-challenge-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/schulte-challenge-ja.mp4) | [schulte-challenge-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/schulte-challenge-en.mp4) |
-| 2 | 一行サーチ / Line Search | [line-search-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/line-search-ja.mp4) | [line-search-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/line-search-en.mp4) |
-| 3 | スピードチェック / Same or Different | [speed-check-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/speed-check-ja.mp4) | [speed-check-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/speed-check-en.mp4) |
-| 4 | 文字探し / Target Hunt | [target-hunt-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/target-hunt-ja.mp4) | [target-hunt-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/target-hunt-en.mp4) |
-| 5 | 瞬間記憶 / Flash Memory | [flash-memory-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/flash-memory-ja.mp4) | [flash-memory-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/flash-memory-en.mp4) |
-| 6 | ロジッククイズ / Logic Quiz | [logic-quiz-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/logic-quiz-ja.mp4) | [logic-quiz-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/logic-quiz-en.mp4) |
-| 7 | イメージ移動 / Mental Path | [mental-path-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/mental-path-ja.mp4) | [mental-path-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/mental-path-en.mp4) |
-| 8 | ペア記憶 / Pair Memory（20/20パーフェクト） | [pair-memory-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/pair-memory-ja.mp4) | [pair-memory-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/pair-memory-en.mp4) |
+## パックA-1：視聴者参加型クイズ＆リアルタイム競争（10本・1080×1920 @ 60fps）
 
----
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `interactive/quiz-flash-digits-en.mp4` | 7.40 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-flash-digits-en.mp4 |
+| `interactive/quiz-flash-digits-ja.mp4` | 7.52 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-flash-digits-ja.mp4 |
+| `interactive/quiz-logic-vol2-en.mp4` | 5.56 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-logic-vol2-en.mp4 |
+| `interactive/quiz-logic-vol2-ja.mp4` | 5.58 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-logic-vol2-ja.mp4 |
+| `interactive/quiz-mental-vol2-en.mp4` | 5.89 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-mental-vol2-en.mp4 |
+| `interactive/quiz-mental-vol2-ja.mp4` | 5.94 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-mental-vol2-ja.mp4 |
+| `interactive/quiz-speed-check-en.mp4` | 6.13 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-speed-check-en.mp4 |
+| `interactive/quiz-speed-check-ja.mp4` | 6.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/quiz-speed-check-ja.mp4 |
+| `interactive/realtime-schulte-en.mp4` | 9.18 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/realtime-schulte-en.mp4 |
+| `interactive/realtime-schulte-ja.mp4` | 9.26 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/interactive/realtime-schulte-ja.mp4 |
 
-## 2. 切り口・世界観プロモ動画（日英8本・1080×1920 / 60fps）
+## パックA-2：未紹介モード＆文字種バリエーション（8本・1080×1920 @ 60fps）
 
-| # | 企画名（JP / EN） | 日本語版（原本直リンク） | 英語版（原本直リンク） |
-| --- | --- | --- | --- |
-| 9 | 1日10分・全8種目ダイジェスト公式ティザー | [teaser-digest-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/teaser-digest-ja.mp4) | [teaser-digest-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/teaser-digest-en.mp4) |
-| 10 | 成長グラフ＆週1ベンチマーク紹介 | [stats-benchmark-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/stats-benchmark-ja.mp4) | [stats-benchmark-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/stats-benchmark-en.mp4) |
-| 11 | 難易度階段チャレンジ（3×3 → 5×5 → 6×6） | [difficulty-ladder-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/difficulty-ladder-ja.mp4) | [difficulty-ladder-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/difficulty-ladder-en.mp4) |
-| 12 | iPad Pro 13インチ大画面ショーケース | [ipad-promo-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/ipad-promo-ja.mp4) | [ipad-promo-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/ipad-promo-en.mp4) |
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `variants/variant-30s-check-en.mp4` | 6.16 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-30s-check-en.mp4 |
+| `variants/variant-30s-check-ja.mp4` | 6.13 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-30s-check-ja.mp4 |
+| `variants/variant-benchmark-en.mp4` | 7.01 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-benchmark-en.mp4 |
+| `variants/variant-benchmark-ja.mp4` | 7.11 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-benchmark-ja.mp4 |
+| `variants/variant-kana-alpha-en.mp4` | 7.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-kana-alpha-en.mp4 |
+| `variants/variant-kana-alpha-ja.mp4` | 7.26 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-kana-alpha-ja.mp4 |
+| `variants/variant-kanji-words-en.mp4` | 7.84 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-kanji-words-en.mp4 |
+| `variants/variant-kanji-words-ja.mp4` | 7.44 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/variants/variant-kanji-words-ja.mp4 |
 
----
+## パックB：ターゲット悩み別フック A/Bテスト（16本・1080×1920 @ 60fps）
 
-## 3. App Store 公式 App Preview（日英4本・30fps・Apple 公式規定準拠）
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `hooks/hook-focus-flash-en.mp4` | 7.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-focus-flash-en.mp4 |
+| `hooks/hook-focus-flash-ja.mp4` | 7.19 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-focus-flash-ja.mp4 |
+| `hooks/hook-focus-speedcheck-en.mp4` | 7.07 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-focus-speedcheck-en.mp4 |
+| `hooks/hook-focus-speedcheck-ja.mp4` | 6.97 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-focus-speedcheck-ja.mp4 |
+| `hooks/hook-noads-digest-en.mp4` | 9.02 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-noads-digest-en.mp4 |
+| `hooks/hook-noads-digest-ja.mp4` | 8.85 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-noads-digest-ja.mp4 |
+| `hooks/hook-noads-schulte-en.mp4` | 7.28 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-noads-schulte-en.mp4 |
+| `hooks/hook-noads-schulte-ja.mp4` | 7.26 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-noads-schulte-ja.mp4 |
+| `hooks/hook-study-digest-en.mp4` | 8.97 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-study-digest-en.mp4 |
+| `hooks/hook-study-digest-ja.mp4` | 8.89 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-study-digest-ja.mp4 |
+| `hooks/hook-study-schulte-en.mp4` | 7.26 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-study-schulte-en.mp4 |
+| `hooks/hook-study-schulte-ja.mp4` | 7.28 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-study-schulte-ja.mp4 |
+| `hooks/hook-work-digest-en.mp4` | 8.99 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-work-digest-en.mp4 |
+| `hooks/hook-work-digest-ja.mp4` | 8.82 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-work-digest-ja.mp4 |
+| `hooks/hook-work-linesearch-en.mp4` | 6.48 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-work-linesearch-en.mp4 |
+| `hooks/hook-work-linesearch-ja.mp4` | 6.56 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/hooks/hook-work-linesearch-ja.mp4 |
 
-| # | デバイス枠（サイズ / fps） | 日本語版（原本直リンク） | 英語版（原本直リンク） |
-| --- | --- | --- | --- |
-| 13 | iPhone 6.9インチ（`886×1920` / 30fps） | [app-preview-iphone-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-iphone-ja.mp4) | [app-preview-iphone-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-iphone-en.mp4) |
-| 14 | iPad 13インチ（`1200×1600` / 30fps） | [app-preview-ipad-ja.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-ipad-ja.mp4) | [app-preview-ipad-en.mp4](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-preview-ipad-en.mp4) |
+## パックC-1：グローバル8言語 SNS縦型ショート（24本・1080×1920 @ 60fps）
 
----
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `global/difficulty-ladder-de-DE.mp4` | 7.96 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-de-DE.mp4 |
+| `global/difficulty-ladder-es-ES.mp4` | 7.95 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-es-ES.mp4 |
+| `global/difficulty-ladder-fr-FR.mp4` | 7.93 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-fr-FR.mp4 |
+| `global/difficulty-ladder-it.mp4` | 7.92 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-it.mp4 |
+| `global/difficulty-ladder-ko.mp4` | 7.81 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-ko.mp4 |
+| `global/difficulty-ladder-pt-BR.mp4` | 7.99 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-pt-BR.mp4 |
+| `global/difficulty-ladder-zh-Hans.mp4` | 7.84 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-zh-Hans.mp4 |
+| `global/difficulty-ladder-zh-Hant.mp4` | 7.94 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/difficulty-ladder-zh-Hant.mp4 |
+| `global/schulte-de-DE.mp4` | 7.02 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-de-DE.mp4 |
+| `global/schulte-es-ES.mp4` | 7.15 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-es-ES.mp4 |
+| `global/schulte-fr-FR.mp4` | 7.18 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-fr-FR.mp4 |
+| `global/schulte-it.mp4` | 7.12 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-it.mp4 |
+| `global/schulte-ko.mp4` | 6.98 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-ko.mp4 |
+| `global/schulte-pt-BR.mp4` | 7.07 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-pt-BR.mp4 |
+| `global/schulte-zh-Hans.mp4` | 7.08 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-zh-Hans.mp4 |
+| `global/schulte-zh-Hant.mp4` | 7.16 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/schulte-zh-Hant.mp4 |
+| `global/teaser-digest-de-DE.mp4` | 8.07 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-de-DE.mp4 |
+| `global/teaser-digest-es-ES.mp4` | 8.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-es-ES.mp4 |
+| `global/teaser-digest-fr-FR.mp4` | 8.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-fr-FR.mp4 |
+| `global/teaser-digest-it.mp4` | 8.00 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-it.mp4 |
+| `global/teaser-digest-ko.mp4` | 7.05 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-ko.mp4 |
+| `global/teaser-digest-pt-BR.mp4` | 8.08 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-pt-BR.mp4 |
+| `global/teaser-digest-zh-Hans.mp4` | 7.98 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-zh-Hans.mp4 |
+| `global/teaser-digest-zh-Hant.mp4` | 7.98 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/global/teaser-digest-zh-Hant.mp4 |
 
-## 台本・SNS投稿キャプション
+## パックC-2：グローバル8言語 App Store 公式 App Preview（8本・886×1920 @ 30fps）
 
-- [promo-series-scripts.md](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/promo-series-scripts.md)（全28本総合ガイド・コピペ用日英キャプション・4週間投稿カレンダー・App Store Connect 登録手順）
-- [short-a-schulte-script.md](https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/short-a-schulte-script.md)（順番タッチ 5×5 詳細タイムライン・台本）
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `app-previews/app-preview-iphone-de-DE.mp4` | 2.42 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-de-DE.mp4 |
+| `app-previews/app-preview-iphone-es-ES.mp4` | 2.47 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-es-ES.mp4 |
+| `app-previews/app-preview-iphone-fr-FR.mp4` | 2.49 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-fr-FR.mp4 |
+| `app-previews/app-preview-iphone-it.mp4` | 2.44 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-it.mp4 |
+| `app-previews/app-preview-iphone-ko.mp4` | 1.20 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-ko.mp4 |
+| `app-previews/app-preview-iphone-pt-BR.mp4` | 2.44 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-pt-BR.mp4 |
+| `app-previews/app-preview-iphone-zh-Hans.mp4` | 2.21 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-zh-Hans.mp4 |
+| `app-previews/app-preview-iphone-zh-Hant.mp4` | 2.33 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/app-previews/app-preview-iphone-zh-Hant.mp4 |
+
+## パックD：YouTube / X / LP 横長16:9 ＆ 正方形1:1（6本・60fps）
+
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `wide-square/feed-square-1x1-digest-en.mp4` | 3.23 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/wide-square/feed-square-1x1-digest-en.mp4 |
+| `wide-square/feed-square-1x1-digest-ja.mp4` | 3.11 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/wide-square/feed-square-1x1-digest-ja.mp4 |
+| `wide-square/feed-square-1x1-schulte-en.mp4` | 2.04 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/wide-square/feed-square-1x1-schulte-en.mp4 |
+| `wide-square/feed-square-1x1-schulte-ja.mp4` | 2.07 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/wide-square/feed-square-1x1-schulte-ja.mp4 |
+| `wide-square/trailer-wide-16x9-en.mp4` | 6.44 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/wide-square/trailer-wide-16x9-en.mp4 |
+| `wide-square/trailer-wide-16x9-ja.mp4` | 6.28 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/wide-square/trailer-wide-16x9-ja.mp4 |
