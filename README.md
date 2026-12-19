@@ -1,10 +1,26 @@
-# シュントレ / OpticDrill: Schulte Table — プロモ動画メガライブラリ（全100本）
+# シュントレ / OpticDrill: Schulte Table — プロモ動画メガライブラリ（全112本）
 
-iPhone / iPad 向け視覚処理速度・脳トレアプリ **「シュントレ - 速読基礎・脳トレ・ビジョントレ」 / 「OpticDrill: Schulte Table」**（v1.0.3・10言語対応）の公式プロモーション動画 **全100本**（原本MP4）の公開リポジトリです。
+iPhone / iPad 向け視覚処理速度・脳トレアプリ **「シュントレ - 速読基礎・脳トレ・ビジョントレ」 / 「OpticDrill: Schulte Table」**（v1.0.4・10言語対応・新チャレンジ3種搭載）の公式プロモーション動画 **全112本**（原本MP4）の公開リポジトリです。
 
 - **総合カタログ＆コピペ用SNS投稿テンプレート**: [mega-catalog-100.md](./mega-catalog-100.md) / [promo-series-scripts.md](./promo-series-scripts.md)
-- **収録内容**: 既存コア28本（ルート直下）＋ 新規72本（参加型10・バリエーション8・悩み別フック16・海外8言語ショート24・海外8言語App Preview 8・横長16:9＆正方形1:1の6）＝ **計100本**
-- **全100本検証済み**: 解像度・FPS・尺・音声ラウドネス（-16〜-21 dB）すべて規格準拠・エラーゼロ。
+- **収録内容**: シュルテ続編6案×日英12本（`sequels/`）＋ 既存コア28本（ルート直下）＋ メガ拡張72本 ＝ **計112本**
+
+## シュルテ続編6案 × 日英（12本・v1.0.4新チャレンジ実機収録・1080×1920 @ 60fps・価格訴求ゼロ）
+
+| ファイル | 原本サイズ | 原本直ダウンロードURL |
+| --- | ---: | --- |
+| `sequels/sequel-6x6-schulte-en.mp4` | 8.67 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-6x6-schulte-en.mp4 |
+| `sequels/sequel-6x6-schulte-ja.mp4` | 8.62 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-6x6-schulte-ja.mp4 |
+| `sequels/sequel-color-schulte-en.mp4` | 7.47 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-color-schulte-en.mp4 |
+| `sequels/sequel-color-schulte-ja.mp4` | 7.91 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-color-schulte-ja.mp4 |
+| `sequels/sequel-decoy-schulte-en.mp4` | 7.18 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-decoy-schulte-en.mp4 |
+| `sequels/sequel-decoy-schulte-ja.mp4` | 7.28 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-decoy-schulte-ja.mp4 |
+| `sequels/sequel-dual-race-en.mp4` | 1.37 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-dual-race-en.mp4 |
+| `sequels/sequel-dual-race-ja.mp4` | 1.43 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-dual-race-ja.mp4 |
+| `sequels/sequel-reverse-schulte-en.mp4` | 7.76 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-reverse-schulte-en.mp4 |
+| `sequels/sequel-reverse-schulte-ja.mp4` | 8.11 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-reverse-schulte-ja.mp4 |
+| `sequels/sequel-time-challenge-en.mp4` | 7.36 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-time-challenge-en.mp4 |
+| `sequels/sequel-time-challenge-ja.mp4` | 7.38 MB | https://raw.githubusercontent.com/sheeplab-blue/speedreading-promo/main/sequels/sequel-time-challenge-ja.mp4 |
 
 ## コア28本（全8種目・4ショーケース・日英App Preview）
 
